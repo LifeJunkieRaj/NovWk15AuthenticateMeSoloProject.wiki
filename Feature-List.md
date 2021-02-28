@@ -42,3 +42,6 @@
 
 ## 9. Bonus - Create Groups
 * Users can create and manage groups and group events
+
+##10. Bonus - Access Events 
+*Users and non-Users can click on events on the homepage without being signed-in
